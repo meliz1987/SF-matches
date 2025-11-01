@@ -1,0 +1,12 @@
+body {
+  background-color: #f5f5f5;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.progress {
+  background-color: #ddd;
+}
+
+.bg-success-subtle {
+  background-color: #c8f7c5 !important;
+}
